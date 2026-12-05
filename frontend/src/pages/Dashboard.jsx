@@ -11,7 +11,7 @@ ChartJS.register(
   PointElement, Title, Tooltip, Legend, ArcElement, Filler
 );
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = `${import.meta.env.VITE_API_URL || 'http://localhost:5000'}/api`;
 const WALLPAPER_URL = '/church.jpg';
 
 const INVENTORY_CATEGORIES = [
